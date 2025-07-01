@@ -1,1 +1,10 @@
-Welcome to the PARKverc wiki!
+Pozdravljeni v dokumentaciji projekta skupine PARKverc!
+
+Ta projekt je nastal kot del študijskega predmeta Umetna inteligenca v avtonomni vožnji v študijskem letu 2025/26.
+
+Vsebina dokumentacije:
+    [1. Projektne specifikacije](https://github.com/BlackHeart3233/PARKverc/wiki/1.-Projektne-specifikacije)
+    Navodila namestitve
+    Ključni primer uporabe
+    Izvedene lastnosti
+
